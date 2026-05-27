@@ -46,7 +46,7 @@ export default function Contact() {
             ))}
           </div>
           {[
-            { label: "Business email", type: "email", placeholder: "jane@company.com.au" },
+            { label: "Your email", type: "email", placeholder: "jane@gmail.com" },
             { label: "Company name", type: "text", placeholder: "Smith & Co Pty Ltd" },
           ].map((f) => (
             <div key={f.label} className="flex flex-col gap-2 mb-4">
@@ -58,6 +58,9 @@ export default function Contact() {
             <label className="text-xs font-medium text-[#C4D4A8]">What do you need help with?</label>
             <select className="bg-[#1A3409]/40 border border-white/10 rounded-lg px-4 py-3 text-sm text-[#C4D4A8] outline-none focus:border-[#A89A40]/40 transition-colors">
               <option value="">Select a service...</option>
+              <option>Website Design & Development</option>
+              <option>SEO / AEO — Rank on Google</option>
+              <option>E-Commerce Store Setup</option>
               <option>Modern Workplace / Intune / EUC</option>
               <option>Network & Office Setup</option>
               <option>Cloud Migration (AWS)</option>
@@ -66,6 +69,7 @@ export default function Contact() {
               <option>AI / Automation Consulting</option>
               <option>Hardware Upgrades</option>
               <option>Office IT Relocation</option>
+              <option>Something else — tell us below</option>
             </select>
           </div>
           <div className="flex flex-col gap-2 mb-6">
