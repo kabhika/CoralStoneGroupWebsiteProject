@@ -4,9 +4,9 @@ import { useRef } from "react";
 import { staggerContainer, staggerItem } from "@/lib/animations";
 
 const plans = [
-  { tier: "Break-Fix", name: "Ad-hoc Support", desc: "For businesses that need help now and then.", price: "$120", unit: "/hr", note: "2hr minimum · No retainer", features: ["On-site or remote", "Hardware upgrades (RAM, SSD)", "Network troubleshooting", "PC setup & config"], cta: "Get a Quote", featured: false },
-  { tier: "Managed", name: "Monthly Retainer", desc: "Proactive IT management, backups, endpoint — flat rate.", price: "$890", unit: "/mo", note: "Per location · NAS setup month 1", features: ["Endpoint management (Intune)", "NAS backup & monitoring", "Security patching", "Priority response", "Monthly health report"], cta: "Book Free Consult", featured: true },
-  { tier: "Project", name: "Cloud & AI Projects", desc: "Fixed-scope cloud, database, and AI engagements.", price: "$2,400", unit: "", note: "Fixed price · Scope upfront", features: ["AWS cloud migration", "Database migration", "AI / LLM integration", "Office IT relocation"], cta: "Discuss Project", featured: false },
+  { tier: "Break-Fix", name: "Ad-hoc Support", desc: "For businesses that need help now and then.", price: "$120", unit: "/hr", note: "2hr minimum · No retainer", features: ["On-site or remote", "Hardware upgrades (RAM, SSD)", "Network troubleshooting", "PC setup & config"], cta: "Get a Quote", planKey: "breakfix", featured: false },
+  { tier: "Managed", name: "Monthly Retainer", desc: "Proactive IT management, backups, endpoint — flat rate.", price: "$890", unit: "/mo", note: "Per location · NAS setup month 1", features: ["Endpoint management (Intune)", "NAS backup & monitoring", "Security patching", "Priority response", "Monthly health report"], cta: "Book Free Consult", planKey: "managed", featured: true },
+  { tier: "Project", name: "Cloud & AI Projects", desc: "Fixed-scope cloud, database, and AI engagements.", price: "$2,400", unit: "", note: "Fixed price · Scope upfront", features: ["AWS cloud migration", "Database migration", "AI / LLM integration", "Office IT relocation"], cta: "Discuss Project", planKey: "project", featured: false },
 ];
 
 export default function Pricing() {

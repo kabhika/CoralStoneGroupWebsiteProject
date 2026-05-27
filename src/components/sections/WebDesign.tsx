@@ -93,6 +93,7 @@ const webPackages = [
       "Post-launch support (30 days)",
     ],
     cta: "Get a Quote",
+    planKey: "web-starter",
     featured: false,
   },
   {
@@ -113,6 +114,7 @@ const webPackages = [
       "Post-launch support (60 days)",
     ],
     cta: "Get a Quote",
+    planKey: "web-business",
     featured: true,
   },
   {
@@ -133,6 +135,7 @@ const webPackages = [
       "Post-launch support (90 days)",
     ],
     cta: "Get a Quote",
+    planKey: "web-ecommerce",
     featured: false,
   },
 ];
