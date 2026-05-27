@@ -4,7 +4,7 @@
 export const CONTACT = {
   companyName: "CoralStone Services Group",
   location: "Sydney, New South Wales, Australia",
-  phone: "+61 4XX XXX XXX", // ← Update with your real number
+  phone: "+61 467 604 791",
   email: "hello@coralstonegroup.com.au",
   emailForward: "abhishek.sinha@coralstonegroup.com.au",
   hours: "Mon–Fri, 8am–6pm AEST",
