@@ -12,7 +12,7 @@ export const CONTACT = {
   
   // Calendar integration - set this to your Microsoft Bookings URL
   // Create one at: https://outlook.office365.com/bookings
-  calendarUrl: "#contact", // ← Replace with your Bookings URL, e.g. "https://outlook.office365.com/owa/calendar/CoralStone@coralstonegroup.com.au/bookings/"
+  calendarUrl: "https://outlook.office365.com/owa/calendar/FreeITConsultation@coralstonegroup.com.au/bookings/",
   
   // Supabase config (for video uploads)
   supabaseUrl: import.meta.env.VITE_SUPABASE_URL || "",
