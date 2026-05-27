@@ -12,7 +12,7 @@ export const CONTACT = {
   
   // Calendar integration - set this to your Microsoft Bookings URL
   // Create one at: https://outlook.office365.com/bookings
-  calendarUrl: "https://outlook.office.com/book/FreeITConsultation@coralstonegroup.com.au/",
+  calendarUrl: "https://calendly.com/abhishek-sinha-coralstonegroup/30min",
   
   // Supabase config (for video uploads)
   supabaseUrl: import.meta.env.VITE_SUPABASE_URL || "",
