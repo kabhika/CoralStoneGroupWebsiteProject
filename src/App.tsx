@@ -4,6 +4,7 @@ import Hero from "./components/sections/Hero";
 import WhyChooseUs from "./components/sections/WhyChooseUs";
 import Story from "./components/sections/Story";
 import Services from "./components/sections/Services";
+import WebDesign from "./components/sections/WebDesign";
 import CTABanner from "./components/sections/CTABanner";
 import Pricing from "./components/sections/Pricing";
 import Insights from "./components/sections/Insights";
@@ -19,6 +20,7 @@ function Home() {
       <WhyChooseUs />
       <Story />
       <Services />
+      <WebDesign />
       <CTABanner />
       <Pricing />
       <Insights />

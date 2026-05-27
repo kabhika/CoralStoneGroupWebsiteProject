@@ -17,7 +17,7 @@ export default function Footer() {
             <a href={`tel:${CONTACT.phone.replace(/\s/g, "")}`} className="text-xs text-[#C4D4A8] hover:text-white transition-colors">{CONTACT.phone}</a>
           </div>
           <nav className="flex gap-6">
-            {["Services", "Insights", "Pricing", "Contact"].map((item) => (
+            {["Services", "Web Design", "Insights", "Pricing", "Contact"].map((item) => (
               <a key={item} href={`#${item.toLowerCase()}`} className="text-xs text-[#C4D4A8] hover:text-white transition-colors">{item}</a>
             ))}
           </nav>

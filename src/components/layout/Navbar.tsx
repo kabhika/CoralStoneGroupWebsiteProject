@@ -22,7 +22,7 @@ export default function Navbar() {
           <img src="/images/CoralStoneLogo-NoBackground.png?v=3" alt="CoralStone" className="object-contain h-[110px] w-auto" />
         </a>
         <div className="hidden md:flex items-center gap-8">
-          {["Services", "Insights", "Pricing", "Contact"].map((item) => (
+          {["Services", "Web Design", "Insights", "Pricing", "Contact"].map((item) => (
             <a key={item} href={`#${item.toLowerCase()}`} className="text-sm font-medium text-[#4A5D3A] hover:text-[#2D5016] transition-colors">{item}</a>
           ))}
         </div>
