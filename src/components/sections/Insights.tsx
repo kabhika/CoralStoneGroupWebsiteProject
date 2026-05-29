@@ -14,7 +14,7 @@ const caseStudies = [
     problem: "A 12-person law firm in Parramatta was paying $6,800/year for an aging on-premise server that crashed twice in six months. Their client files were at risk, and lawyers couldn't access documents from court.",
     solution: "Migrated their entire practice to Microsoft 365 + SharePoint with Azure AD. Implemented automated backups, MFA for all staff, and mobile access to case files.",
     result: "$40K saved over 3 years. Zero downtime since migration. Lawyers now access files from any device, anywhere.",
-    date: "May 20, 2026",
+    date: "April 20, 2025",
   },
   {
     image: "/images/insights/case-study-construction.jpg",
@@ -32,7 +32,7 @@ const caseStudies = [
     problem: "A 5-doctor medical clinic in Western Sydney woke up to encrypted patient records and a $85,000 ransom demand. Their backup hadn't run in 3 weeks.",
     solution: "Used our disaster recovery protocol: isolated the network, rebuilt from the last clean backup, restored patient data from our offsite NAS backup, and patched the vulnerability within 4 hours.",
     result: "Zero patient data lost. Practice operational by lunch. No ransom paid. New automated backup system now in place.",
-    date: "April 15, 2026",
+    date: "September 15, 2024",
   },
 ];
 
